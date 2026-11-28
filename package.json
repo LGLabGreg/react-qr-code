@@ -40,7 +40,7 @@
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.10",
     "@vitejs/plugin-react": "^6.2.1",
     "@vitest/coverage-v8": "5.1.0",
     "concurrently": "^10.0.7",
