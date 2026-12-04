@@ -28,31 +28,31 @@
       "oxfmt"
     ],
     "packages/**/*.{ts,tsx}": [
-      "oxlint --deny-warnings"
+      "oxlint --deny-warnings --no-error-on-unmatched-pattern"
     ],
     "apps/docs/**/!(*.d).{ts,tsx}": [
-      "oxlint --config apps/docs/.oxlintrc.json --deny-warnings"
+      "oxlint --config apps/docs/.oxlintrc.json --deny-warnings --no-error-on-unmatched-pattern"
     ]
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.6",
-    "@vitejs/plugin-react": "^6.2.1",
-    "@vitest/coverage-v8": "5.1.0",
-    "concurrently": "^10.0.7",
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "concurrently": "^10.1.0",
     "husky": "^9.1.7",
-    "jsdom": "^31.0.0",
-    "lint-staged": "^17.6.0",
-    "oxfmt": "^0.77.0",
-    "oxlint": "^1.92.0",
+    "jsdom": "^31.0.1",
+    "lint-staged": "^17.6.3",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "typescript": "~7.0.2",
-    "vite": "^8.3.6",
-    "vitest": "^5.1.0"
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
   }
 }
