@@ -83,7 +83,7 @@
     "react-native": "^0.88.1",
     "react-native-svg": "^15.16.2",
     "typescript": "~7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vite-plugin-dts": "^5.1.2"
   }
 }
